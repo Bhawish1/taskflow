@@ -1,0 +1,9 @@
+/test.db
+/env
+/dump.rdb
+/.venv/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
