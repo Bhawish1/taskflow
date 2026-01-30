@@ -12,3 +12,6 @@ python-multipart
 redis
 pydantic[email]
 pytest==7.4.4
+celery>=5.3
+redis>=5.0
+python-dateutil
