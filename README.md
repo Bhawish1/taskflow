@@ -12,25 +12,13 @@ JWT-based login & registration
 
 Teams
 
-Create teams
-
 Admin & member roles
-
-Add / remove members
 
 Prevent removal of last admin
 
 Tasks
 
 Create and assign tasks within teams
-
-Update task details (partial updates)
-
-Update task status (todo, in_progress, done)
-
-Delete tasks (admin-only)
-
-List tasks by team
 
 Permissions
 
@@ -45,8 +33,6 @@ Celery + Redis
 Non-blocking email notifications on task creation
 
 Testing
-
-Pytest
 
 Dependency overrides
 
@@ -73,9 +59,5 @@ Pytest
 Clean, scalable architecture
 
 Async background jobs
-
-Realistic permission handling
-
-Production-ready patterns
 
 Designed for deployment (Render)
