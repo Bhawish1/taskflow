@@ -14,15 +14,9 @@ Teams
 
 Admin & member roles
 
-Prevent removal of last admin
-
 Tasks
 
-Create and assign tasks within teams
-
 Permissions
-
-Centralized access control
 
 Admin / assignee / member rules
 
@@ -33,10 +27,6 @@ Celery + Redis
 Non-blocking email notifications on task creation
 
 Testing
-
-Dependency overrides
-
-Isolated test database
 
 🛠 Tech Stack
 
